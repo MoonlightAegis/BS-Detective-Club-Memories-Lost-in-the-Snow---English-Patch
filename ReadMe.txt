@@ -1,5 +1,5 @@
 To play:
-Use your patcher of choice to apply to clean roms of all three parts of the Japanese version of the BS Detective Club games. 
+Use your patcher of choice to apply to clean roms of all three parts of the Japanese version of the BS Detective Club games. The BS-X bios are needed to play at present.
 
 To carry over save data:
 Rename your save file from the previous part to the name of the next part.
